@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Super Sell — Price Drops & Penny Deals</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-grid"></div>
+
+  <header class="header">
+    <div class="logo">
+      <span class="logo-icon">💰</span>
+      <h1>Super Sell</h1>
+      <span class="tagline">Price drops · Penny items · Clearance finds</span>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- Search bar -->
+    <section class="search-section">
+      <div class="search-wrap">
+        <input type="text" id="searchInput" placeholder="Search for deals, penny items, or products..." autocomplete="off">
+        <button id="searchWholeWeb" class="btn btn-primary">
+          <span class="btn-icon">🌐</span>
+          Search Whole Web
+        </button>
+        <button id="searchRetailers" class="btn btn-secondary">
+          <span class="btn-icon">🏪</span>
+          Search Retailers
+        </button>
+        <button id="searchPenny" class="btn btn-penny">
+          <span class="btn-icon">🪙</span>
+          $0.01 Penny / Glitch
+        </button>
+      </div>
+    </section>
+
+    <!-- Mode buttons -->
+    <section class="mode-section">
+      <h2>Quick access</h2>
+      <div class="mode-grid">
+        <button id="modeWholeWeb" class="mode-card active">
+          <span class="mode-icon">🌐</span>
+          <h3>Whole Web</h3>
+          <p>Deal aggregators, price trackers, penny finders across the entire web</p>
+        </button>
+        <button id="modeRetailers" class="mode-card">
+          <span class="mode-icon">🏪</span>
+          <h3>Retailers</h3>
+          <p>Home Depot, Dollar General, Walmart, Target — clearance & penny items</p>
+        </button>
+        <button id="modePenny" class="mode-card penny-highlight">
+          <span class="mode-icon">🪙</span>
+          <h3>$0.01 Penny / Glitch</h3>
+          <p>Items at $0.01 — often show out of stock online but may be in-store. BrickSeek, Penny Central, community SKUs.</p>
+        </button>
+      </div>
+    </section>
+
+    <!-- Results area -->
+    <section class="results-section" id="resultsSection">
+      <div class="results-header">
+        <h2 id="resultsTitle">Whole Web — Price drops & penny deals</h2>
+        <div id="pennyTip" class="penny-tip" style="display:none">
+          <strong>How penny items work:</strong> Retailers mark clearance at $0.01 to signal removal. Often show &quot;out of stock&quot; online but remain in-store. Enter a <strong>SKU</strong> or <strong>UPC</strong> in the search bar, then click $0.01 — BrickSeek will check store inventory. Look for clearance tags ending in .02, .03, .04 — these become penny next. Use Penny Central for community-found SKUs.
+        </div>
+      </div>
+      <div class="results-grid" id="resultsGrid">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Super Sell · Find the best deals · Open-source deal finder</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
